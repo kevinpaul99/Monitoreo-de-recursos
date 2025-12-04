@@ -2,7 +2,6 @@
 
 # Script de Monitoreo de Recursos del Sistema
 # Autor: Kevin Gomez
-# Modificado para no depender de 'bc' (usa awk para mayor compatibilidad)
 
 # Archivo de salida
 OUTPUT_FILE="monitoreo_recursos.txt"
